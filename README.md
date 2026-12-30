@@ -3,6 +3,14 @@
 > **Speak. Show. Hear.**  
 > Real-time voice + vision AI assistant. Speak, show your camera, and hear natural responses — all under 2 seconds with zero local GPU.
 
+## Demo
+
+[![Boarding pass conversation](assets/VoxLens.gif)](assets/VoxLens.mp4)
+
+In this simulated conversation, a traveler shows a boarding pass and asks which gate to use and how much time is left.
+
+[Watch the 20-second demo with sound](assets/VoxLens.mp4)
+
 ----
 
 ## Table of Contents
